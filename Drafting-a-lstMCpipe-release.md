@@ -6,3 +6,7 @@
 1. Make the release
 1. Check if the new version in Zenodo is fine
 1. Manually upload to PyPi
+```
+python setup.py sdist
+twine upload dist/lstmcpipe-ver.tar.gz
+```
