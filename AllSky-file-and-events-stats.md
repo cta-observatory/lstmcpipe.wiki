@@ -1,3 +1,5 @@
+# Snippet
+
 ```
 import os
 
@@ -34,6 +36,8 @@ for category, multiplier in categories:
         print(f"{row[0]} | {row[1]} | {row[2]} | {row[3]} | {row[3]/row[2]}")
 ```
 
+# Stats
+
 dec | particle | number of subdirs | total number of events (approx) | average per node
 --- | --- | --- | --- | ---
 dec_931 | GammaDiffuse | 20 | 263340000 | 13167000.0
@@ -48,5 +52,3 @@ dec_6676 | Protons | 20 | 58688000 | 2934400.0
 dec_min_413 | Protons | 20 | 58590000 | 2929500.0
 dec_2276 | Protons | 19 | 173458600 | 9129400.0
 dec_4822 | Protons | 19 | 52535000 | 2765000.0
-(lstchain-v0.10.4) [lstanalyzer@tcs06 lstmcpipe]$
-Vous avez du courrier dans /var/spool/mail/lstanalyzer
