@@ -1,4 +1,22 @@
-# Snippet
+# Stats
+
+dec | particle | number of subdirs | total number of events (approx) | average per node
+--- | --- | --- | --- | ---
+dec_931 | GammaDiffuse | 20 | 263340000 | 13167000.0
+dec_3476 | GammaDiffuse | 20 | 264900000 | 13245000.0
+dec_6676 | GammaDiffuse | 20 | 264120000 | 13206000.0
+dec_min_413 | GammaDiffuse | 20 | 261420000 | 13071000.0
+dec_2276 | GammaDiffuse | 19 | 648774000 | 34146000.0
+dec_4822 | GammaDiffuse | 19 | 235353000 | 12387000.0
+dec_931 | Protons | 20 | 58877000 | 2943850.0
+dec_3476 | Protons | 20 | 87395000 | 4369750.0
+dec_6676 | Protons | 20 | 58688000 | 2934400.0
+dec_min_413 | Protons | 20 | 58590000 | 2929500.0
+dec_2276 | Protons | 19 | 173458600 | 9129400.0
+dec_4822 | Protons | 19 | 52535000 | 2765000.0
+
+
+# Code snippet to reproduce
 
 ```
 import os
@@ -35,20 +53,3 @@ for category, multiplier in categories:
     for row in summary_table:
         print(f"{row[0]} | {row[1]} | {row[2]} | {row[3]} | {row[3]/row[2]}")
 ```
-
-# Stats
-
-dec | particle | number of subdirs | total number of events (approx) | average per node
---- | --- | --- | --- | ---
-dec_931 | GammaDiffuse | 20 | 263340000 | 13167000.0
-dec_3476 | GammaDiffuse | 20 | 264900000 | 13245000.0
-dec_6676 | GammaDiffuse | 20 | 264120000 | 13206000.0
-dec_min_413 | GammaDiffuse | 20 | 261420000 | 13071000.0
-dec_2276 | GammaDiffuse | 19 | 648774000 | 34146000.0
-dec_4822 | GammaDiffuse | 19 | 235353000 | 12387000.0
-dec_931 | Protons | 20 | 58877000 | 2943850.0
-dec_3476 | Protons | 20 | 87395000 | 4369750.0
-dec_6676 | Protons | 20 | 58688000 | 2934400.0
-dec_min_413 | Protons | 20 | 58590000 | 2929500.0
-dec_2276 | Protons | 19 | 173458600 | 9129400.0
-dec_4822 | Protons | 19 | 52535000 | 2765000.0
